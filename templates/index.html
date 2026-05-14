@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spam Email Detector</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>📧 Spam Email Detector</h1>
+    <p class="subtitle">Powered by TensorFlow LSTM</p>
+
+    <textarea id="emailInput"
+              placeholder="Paste your email content here..."
+              rows="10"></textarea>
+
+    <button id="predictBtn" onclick="analyzeEmail()">
+      Analyze Email
+    </button>
+
+    <!-- Result Card (hidden until prediction) -->
+    <div id="resultCard" class="result-card hidden">
+      <div id="labelBadge" class="badge"></div>
+      <p id="confidenceText" class="confidence"></p>
+      <details>
+        <summary>View cleaned text</summary>
+        <p id="cleanedText" class="cleaned"></p>
+      </details>
+    </div>
+
+    <div id="errorMsg" class="error hidden"></div>
+  </div>
+
+  <script src="/static/js/script.js"></script>
+</body>
+</html>
